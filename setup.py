@@ -97,6 +97,7 @@ setup(
     tests_require=test_requirements,
     extras_require={
         "security": [],
+        "simplejson": ["simplejson"],
         "socks": ["PySocks>=1.5.6, !=1.5.7"],
         "use_chardet_on_py3": ["chardet>=3.0.2,<6"],
     },
